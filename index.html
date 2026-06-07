@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ича Ривер Лодж - главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-container">
+        <div class="logo">
+            <img src="https://placehold.co/50x50/1e3a2f/white?text=Р" alt="logo">
+            <span>ИЧА РИВЕР ЛОДЖ</span>
+        </div>
+        <nav class="nav-menu">
+            <a href="index.html">Главная</a>
+            <a href="#about">О нас</a>
+            <a href="#fish">Рыбалка</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#accommodation">Проживание</a>
+            <a href="#about-place">О реке Ича</a>
+            <a href="#booking">Контакты</a>
+            <a href="#specials">Спецпредложения</a>
+        </nav>
+        <div class="header-right">
+            <div class="user-info" id="userInfo"><i class="fas fa-user"></i> <span id="userName">Гость</span></div>
+            <button id="themeToggleBtn" class="theme-toggle-btn">Тема</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="banner">
+        <div class="container">
+            <h1>ОТДЫХ НА ПРИРОДЕ С КОМФОРТОМ</h1>
+            <p>ПОПРОБУЙТЕ РЫБАЛКУ НА РЕКЕ</p>
+            <a href="#booking" class="btn">ПОДОБРАТЬ ТУР</a>
+           
+        </div>
+    </section>
+
+    <div class="top-links"><div class="container">
+        <a href="#">Рыбалка.</a> <a href="#">Флаверка.</a> <a href="#">Проживание.</a>
+        <a href="#about-place">О реке Ича.</a> <a href="#booking">Контакты.</a> <a href="#">Спецпредложения</a>
+    </div></div>
+
+    <section class="section"><div class="container">
+        <h2>РЫБОЛОВНОЕ ПУТЕШЕСТВИЕ С НАДЕЖНЫМ ОРГАНИЗАТОРОМ</h2>
+        <p><strong>ICHARIVERLODGE - 19 ЛЕТ РЫБОЛОВНОГО КАЙДЗЕН</strong></p>
+        <p>На протяжении девятнадцати лет мы оснащали базу. Размещение в бунгало с отоплением и электричеством.</p>
+        <a href="#booking" class="btn secondary">ПОДОБРАТЬ ТУР</a>
+    </div></section>
+
+    <section class="section gray"><div class="container">
+        <h2>ПОДОБРАТЬ ТУР</h2>
+        <p>Размещение в комфортных бунгалох с отоплением и электричеством. Команда имеет многолетний опыт.</p>
+        <a href="#about-place" class="more">ПОДРОБНЕЕ О МЕСТЕ →</a>
+    </div></section>
+
+    <section id="about-place" class="section dark"><div class="container">
+        <h2>РЕКА ИЧА УНИКАЛЬНА — В НЕЙ ВСЕ 9 ВИДОВ ЛОСОСЕВЫХ</h2>
+        <div class="tags"><span>МИКИЖА</span><span>ГОЛЕЦ</span><span>КУНДЖА</span><span>КИЖУЧ</span><span>КЕТА</span><span>ЧАВЫЧА</span><span>НЕРКА</span></div>
+        <h3>МИКИЖА</h3>
+        <p>Жемчужина Камчатки. Размеры 35-50 см, до 90 см по принципу "поймал-отпустил". Зрелищные прыжки поперек течения.</p>
+    </div></section>
+
+    <section class="section"><div class="container"><div class="slider-box">
+        <div class="slider"><img src="https://avatars.mds.yandex.net/i?id=0e282dc641df584ac6baea2e68af01c7_l-9099630-images-thumbs&n=13"><img src="https://avatars.mds.yandex.net/i?id=bc326cd7f109d4286a47a078f8772b04_l-5139440-images-thumbs&n=13"><img src="https://avatars.mds.yandex.net/i?id=a86d1cde7c09a1e361d012d0456181f3_l-5278533-images-thumbs&n=13"></div>
+        <button class="prev">❮</button><button class="next">❯</button>
+        <div class="dots"></div>
+    </div></div></section>
+
+    <section class="section"><div class="container"><h2>СНАРЯЖЕНИЕ</h2><div class="products" id="products"></div></div></section>
+
+    <section id="booking" class="section gray"><div class="container">
+        <h2>РЫБА МОЕЙ МЕЧТЫ</h2>
+        <p class="pres-title">ПРЕЗЕНТАЦИЯ ТУРА ICHARIVERLODGE</p>
+        <form id="userForm">
+            <input type="text" id="nameInput" placeholder="Как к вам обращаться?" required>
+            <input type="tel" placeholder="+7" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Сообщение" rows="3"></textarea>
+            <label><input type="checkbox" required> Согласие на обработку данных</label>
+            <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+        <div class="btns"><a href="#" id="openPdf" class="btn-outline">Открыть презентацию</a><a href="#" id="openGallery" class="btn-outline">Смотреть галерею</a></div>
+    </div></section>
+
+    <section class="section center"><div class="container">
+        <div class="badge">Камчатка</div>
+        <h2>РЫБАЛКА С ЖЕНОЙ НА КАМЧАТКЕ<br><span>ИЧА РИВЕР ЛОДЖ</span></h2>
+        <p>РЫБОЛОВНЫЙ ТУР, О КОТОРОМ ТЫ БУДЕШЬ МЕЧТАТЬ</p>
+        <p class="small">РЕКА ИЧА. РЫБАЛКА В СЕНТЯБРЕ.</p>
+    </div></section>
+
+    <section class="section"><div class="container"><h2>ТЕСТ: ЗНАЕТЕ ЛИ ВЫ РЫБАЛКУ?</h2>
+        <div id="test"></div>
+        <button class="btn" id="submitTest">Проверить</button>
+    </div></section>
+
+    <section class="section"><div class="container"><h2>ЧАСТЫЕ ОТВЕТЫ</h2>
+        <div class="faq"><div class="faq-item"><div class="faq-q">ЧТО ВКЛЮЧЕНО? <span>+</span></div><div class="faq-a">Трансфер, проживание, питание, гид, снасти</div></div>
+        <div class="faq-item"><div class="faq-q">КОГДА ЛУЧШЕ ЕХАТЬ? <span>+</span></div><div class="faq-a">Июль-сентябрь</div></div>
+        <div class="faq-item"><div class="faq-q">ГДЕ ЖИТЬ? <span>+</span></div><div class="faq-a">Бунгало на берегу</div></div>
+        <div class="faq-item"><div class="faq-q">КАКАЯ РЫБА? <span>+</span></div><div class="faq-a">Чавыча, кижуч, нерка, микижа, кунджа</div></div>
+        <div class="faq-item"><div class="faq-q">МЕДВЕДИ? <span>+</span></div><div class="faq-a">Да, с егерем безопасно</div></div>
+        <div class="faq-item"><div class="faq-q">ЧТО БРАТЬ? <span>+</span></div><div class="faq-a">Теплые вещи, дождевик</div></div>
+    </div></div></section>
+</main>
+
+<footer class="footer"><div class="container">
+    <div class="footer-links"><div><a href="index.html">Главная</a><a href="about.html">О нас</a><a href="#">Рыбалка</a><a href="#">Галерея</a></div><div><a href="#about-place">О реке Ича</a><a href="#booking">Контакты</a><a href="#">Спецпредложения</a></div></div>
+    <div class="footer-bottom"><div>KAMLES.RU<br>Рыбалка на Камчатке</div><div><a href="#">Политика</a> <a href="#">Подбор снастей</a></div></div>
+</div></footer>
+
+<div id="modal" class="modal"><div class="modal-content"><div class="modal-header"><span>Результаты теста</span><span class="close">&times;</span></div><div class="modal-body"></div></div></div>
+<a href="#" class="to-top" id="toTop">↑</a>
+
+<script src="script.js"></script>
+</body>
+</html>         
